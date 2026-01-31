@@ -1,0 +1,17 @@
+composer.lock
+readme.md
+.gitigonre
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database config (nếu có file riêng)
+config/database.php
